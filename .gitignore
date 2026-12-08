@@ -1,0 +1,26 @@
+# Build products
+/rover
+/rover.exe
+*.o
+*.obj
+*.exe
+*.out
+*.pdb
+/build/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Original submission metadata does not belong in the code repository
+metadata.yml
+/originals/
